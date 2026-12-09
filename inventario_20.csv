@@ -1,0 +1,21 @@
+﻿ID;Grupo;Tipo documental;Páginas;Reutilizado do piloto ERI-GO
+D01;G1;Termo de Referência;117;Não
+D02;G1;Estudo Técnico Preliminar;23;Não
+D03;G1;Edital;168;Não
+D04;G1;Contrato;14;Não
+D05;G2;Termo Aditivo;4;Não
+D06;G2;Termo de Apostilamento;3;Não
+D07;G2;Termo de Recebimento Definitivo;2;Não
+D08;G3;Parecer Administrativo;3;Não
+D09;G3;Parecer Técnico;12;Não
+D10;G3;Parecer Jurídico;22;Não
+D11;G4;Mapa Comparativo de Preços;1;Sim
+D12;G4;Relatório de Pesquisa de Preços;259;Sim
+D13;G4;Boletim de Medição;4;Sim
+D14;G4;Nota Fiscal;1;Sim
+D15;G4;Nota de Empenho;3;Sim
+D16;G4;Ordem Bancária;2;Sim
+D17;G5;Despacho;3;Não
+D18;G5;Ofício;7;Não
+D19;G5;Portaria;3;Não
+D20;G5;Comunicação administrativa;2;Não
