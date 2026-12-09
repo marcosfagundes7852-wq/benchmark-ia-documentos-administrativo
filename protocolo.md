@@ -10,4 +10,3 @@ Em 8 de dezembro de 2026, o conjunto consolidado compreende 685 registros import
 
 Este protocolo documenta retrospectivamente os procedimentos da revisão; não constitui pré-registro prospectivo.
 
-A divergência histórica de Scopus (191 versus 202 registros) permanece sem conciliação documental; o fluxo consolidado foi preservado. As exclusões de textos com pontuação elevada foram justificadas qualitativamente; parte da fundamentação foi reconstruída retrospectivamente.
