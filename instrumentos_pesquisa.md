@@ -1,7 +1,9 @@
 # Instrumentos de pesquisa
 
-O banco compreende 53 perguntas: 33 gerais e 20 específicas. A matriz apresenta os 680 pares potenciais documento–pergunta, com campos destinados à classificação de aplicabilidade e seleção. A rubrica contempla sete critérios ordinais e três marcadores binários; o acerto documental completo é um indicador derivado, e a estabilidade é avaliada separadamente.
+O banco de perguntas é composto por 53 enunciados, sendo 33 gerais e 20 específicos. A matriz de aplicabilidade contempla 680 combinações potenciais entre documentos e perguntas, com campos destinados à classificação e à seleção das unidades experimentais.
 
-Os campos de classificação e seleção não preenchidos representam etapas não concluídas. As respostas de referência não integram a distribuição pública.
+A rubrica de avaliação compreende sete critérios ordinais e três indicadores binários, permitindo analisar diferentes dimensões da qualidade das respostas. O acerto documental completo constitui um indicador derivado dos critérios principais, enquanto a estabilidade das respostas é avaliada separadamente.
 
-Na edição RC6, foram revisados 13 enunciados: P07–P10, P14, P16, P25–P27, P32, P38, P44 e P53. P15 foi mantida e diferenciada de P32. O banco preserva os enunciados originais e registra os vigentes e os motivos das alterações. A matriz e as planilhas incorporam os enunciados revisados. A aplicabilidade por documento, os referentes específicos (inclusive o requisito central de P14) e as respostas Gold ainda serão conferidos e validados antes da coleta; não se alega validação humana já realizada.
+O banco de perguntas, a matriz de aplicabilidade e as planilhas de avaliação estão integrados e padronizados. A classificação definitiva da aplicabilidade, a seleção das unidades experimentais e a validação documental e humana das respostas de referência (Gold) serão concluídas antes da coleta experimental.
+
+As respostas de referência não integram os materiais disponibilizados publicamente, a fim de preservar a integridade da avaliação experimental.
