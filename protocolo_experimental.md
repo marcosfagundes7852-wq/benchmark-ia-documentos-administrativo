@@ -1,13 +1,49 @@
 # Protocolo experimental
 
-A avaliação prevê três APIs (OpenAI, Anthropic e Google Gemini), 240 pares gerais distribuídos entre cinco grupos, 20 pares específicos e duas repetições adicionais de 24 pares gerais por API. O total previsto é de 780 execuções principais e 144 adicionais, perfazendo 924 registros planejados. As reservas não equivalem a respostas coletadas.
+O experimento prevê a avaliação de três APIs de inteligência artificial generativa (OpenAI, Anthropic e Google Gemini), utilizando 240 pares gerais distribuídos entre cinco grupos documentais e 20 pares específicos. Para a análise de estabilidade, serão realizadas duas execuções adicionais de 24 pares gerais por API.
 
-A avaliação utiliza a rubrica de dez critérios em `rubrica_10_criterios.csv`. O acerto documental completo requer nota 2 nos critérios correção factual, completude e fidelidade/evidência documental. Os campos vazios não representam nota zero. A estabilidade é analisada separadamente. Os identificadores técnicos dos modelos e parâmetros de execução serão registrados conforme a implementação do experimento.
+O planejamento contempla 780 execuções principais e 144 adicionais, totalizando 924 respostas previstas. Esses quantitativos correspondem ao dimensionamento experimental, não a resultados já coletados.
 
-Não há resultados experimentais nesta edição.
+A avaliação será realizada mediante a rubrica de dez critérios, disponível no arquivo `rubrica_10_criterios.csv`. O acerto documental completo corresponde à obtenção da pontuação máxima (2) nos critérios de correção factual, completude e fidelidade à evidência documental. Os campos não preenchidos não representam pontuação zero.
 
-## Avaliação e planejamento
+Os identificadores técnicos dos modelos, os parâmetros e as condições de execução serão registrados durante a implementação experimental.
 
-A rubrica contém sete critérios ordinais (0–2), dos quais correção factual, completude e fidelidade/evidência são principais, e três marcadores binários (0–1). Os quatro critérios ordinais complementares são precisão, consistência, clareza e profundidade. A segunda codificação de 20% das respostas iniciais prevê 156 avaliações adicionais. No cenário integral, 780 respostas iniciais + 144 repetições = 924 respostas; 924 + 156 = 1.080 avaliações humanas; dez critérios por avaliação = 10.800 decisões (7.800 iniciais, 1.560 da segunda avaliação, 1.440 das repetições). Estimativa de 54 horas a três minutos por avaliação, a testar em piloto, sem treinamento, Gold ou adjudicação.
+## Avaliação e dimensionamento
 
-Os 53 enunciados vigentes (RC6), incluindo 13 revisados, estão no banco e nas planilhas. Antes da coleta, a matriz de aplicabilidade e os referentes das perguntas serão conferidos; o Gold será validado por revisão documental e humana independente. A seleção de 240 pares gerais (48 por grupo) terá adequação verificada prospectivamente por simulação de cenários do modelo misto, com precisão-alvo pré-especificada. Singularidade e não convergência serão tratadas por diagnóstico, ajuste de otimização e simplificação pré-especificada de componentes não identificáveis; se necessário, relatar apenas resultados descritivos. A estabilidade será descrita pela proporção de pares com três classificações de acerto iguais, proporção com três acertos e amplitude das notas ordinais, reportando perdas e denominadores. Os códigos de coleta, consolidação e análise serão desenvolvidos após a qualificação.
+A rubrica compreende sete critérios ordinais (0–2) e três indicadores binários (0–1). Os critérios ordinais são classificados em:
+
+- **Principais:** correção factual, completude e fidelidade à evidência documental.
+- **Complementares:** precisão, consistência interna, clareza e profundidade.
+
+Os indicadores binários identificam a ocorrência de erros, omissões e alucinações.
+
+A avaliação independente de 20% das respostas iniciais prevê 156 avaliações adicionais. O dimensionamento total compreende:
+
+| Etapa                                             | Quantidade |
+| ------------------------------------------------- | ---------- |
+| Respostas iniciais                                | 780        |
+| Respostas adicionais para análise de estabilidade | 144        |
+| Total de respostas                                | 924        |
+| Avaliações independentes adicionais               | 156        |
+| Total de avaliações humanas                       | 1.080      |
+| Total de decisões por critério                    | 10.800     |
+
+Considerando uma duração média de três minutos por avaliação, estima-se uma carga de trabalho de 54 horas, sujeita à confirmação em teste piloto, sem contabilizar o treinamento dos avaliadores, a validação do Gold e a resolução de divergências.
+
+## Preparação e validação experimental
+
+O banco de 53 perguntas está integrado à matriz de aplicabilidade e às planilhas de avaliação. Antes da coleta experimental, serão concluídas a classificação da aplicabilidade, a seleção das unidades experimentais e a validação documental e humana independente das respostas de referência (Gold).
+
+A adequação da amostra de 240 pares gerais, distribuídos igualmente entre os cinco grupos documentais, será verificada mediante simulações de cenários do modelo estatístico de efeitos mistos, considerando critérios de precisão previamente estabelecidos.
+
+Eventuais problemas de convergência ou singularidade serão tratados mediante diagnóstico, ajustes de otimização e simplificação previamente definida dos componentes do modelo. Caso não seja possível obter estimativas confiáveis, os resultados serão apresentados de forma descritiva.
+
+## Análise de estabilidade
+
+A estabilidade das respostas será avaliada separadamente, considerando a proporção de pares com classificações de acerto idênticas nas três execuções, a proporção de pares com acerto documental completo nas três execuções e a amplitude das pontuações ordinais.
+
+Serão registrados os denominadores utilizados e eventuais perdas experimentais.
+
+Os códigos de coleta, consolidação e análise dos dados serão desenvolvidos após a qualificação, conforme os procedimentos metodológicos estabelecidos neste protocolo.
+
+Reconciliar a contagem das avaliaçõesExplicitar o desenho das 780 execuções
