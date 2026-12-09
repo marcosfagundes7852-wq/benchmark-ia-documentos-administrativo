@@ -56,6 +56,4 @@ Os materiais estão sujeitos aos direitos de seus respectivos titulares. As refe
 | D19 | Portaria | 3 | [PDF](D19_revisao_minimizada.pdf) |
 | D20 | Comunicação administrativa | 2 | [PDF](D20_revisao_minimizada.pdf) |
 
-**Revisão RC6 (09/12/2026):** 13 enunciados revisados (P07–P10, P14, P16, P25–P27, P32, P38, P44 e P53); P15 mantida. O banco preserva os originais e registra a versão vigente, reproduzida na matriz e nas planilhas. A classificação de aplicabilidade e a validação documental e humana do Gold permanecem pendentes antes da coleta.
 
-**Revisão RC7:** substituição das cópias textuais da RC6 por PDFs derivados diretamente dos originais, com tarjas localizadas. Os 53 enunciados da RC6, os 680 pares candidatos, as planilhas e os resultados da RSL permanecem vigentes e inalterados. A revisão integral de informações em imagens e a autorização de divulgação permanecem necessárias.
