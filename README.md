@@ -21,7 +21,7 @@ Todos os materiais estão disponíveis na raiz do repositório, organizados por 
 | Instrumentos | [Descrição](instrumentos_pesquisa.md), [banco de perguntas](banco_53_perguntas.csv), [matriz de aplicabilidade](matriz_aplicabilidade.csv), [rubrica de avaliação](rubrica_10_criterios.csv). |
 | Experimento | [Protocolo experimental](protocolo_experimental.md), [planilha de avaliação das APIs](Avaliacao_3_APIs.xlsx), [script de consolidação](consolidar_avaliacao.py). |
 | Planilhas e documentação | [Planilhas metodológicas](Planilhas_metodologicas.xlsx), [convenções](LEIA_ME.md), [manifesto de integridade](MANIFESTO.csv). |
-| Referências | [Registros bibliográficos](referencias.csv), [notas bibliográficas](notas_referencias.md). |
+| Referencial | [Registros bibliográficos](referencias.csv), [notas bibliográficas](notas_referencias.md). |
 
 ## Escopo dos materiais
 
