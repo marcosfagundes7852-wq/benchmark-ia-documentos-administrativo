@@ -1,17 +1,23 @@
-# Corpus e condições de acesso — revisão RC7 (09/12/2026)
+# Corpus documental e condições de acesso
 
-O corpus reúne 20 documentos administrativos, identificados por D01–D20, em cinco grupos. O inventário registra tipos documentais e páginas. As 20 cópias desta edição foram produzidas diretamente dos PDFs originais recuperados do acervo privado, substituindo as cópias textuais da RC6. Não houve reconstrução de páginas, substituição de tabelas por texto ou supressão deliberada de parágrafos inteiros.
+O corpus é composto por 20 documentos administrativos, identificados pelos códigos D01–D20 e distribuídos em cinco grupos documentais. O inventário apresenta a classificação, os tipos documentais e a quantidade de páginas de cada arquivo.
 
-## Procedimento
+Os documentos foram submetidos a tratamento seletivo das informações protegidas, diretamente nos arquivos PDF originais, preservando a estrutura, a formatação, a paginação e o conteúdo relevante para a análise experimental.
 
-Foram aplicadas tarjas pretas localizadas aos valores identificados no texto de CPF (inclusive parcialmente mascarados), SIAPE, agência, conta bancária, chave Pix, identificadores de transações e endereços de e-mail não institucionais detectados, além dos códigos/QR de conferência de originais que poderiam contornar o tratamento. Não foram encontrados valores de RG nos padrões pesquisados. Os nomes de órgãos, servidores em funções oficiais, empresas, CNPJ de pessoas jurídicas, números de processos, documentos administrativos, datas, cláusulas, tabelas, valores financeiros e endereços e contatos institucionais foram preservados, salvo coincidência com os campos de proteção identificados (por exemplo, CNPJ utilizado como chave Pix). Os links ativos de acesso a fontes privadas foram desativados. Foram removidos metadados e anexos incorporados quando presentes. A eliminação do texto subjacente às tarjas foi executada por operação de redação de PDF, e não por simples cobertura visual.
+## Procedimento de proteção de dados
 
-## Conferência
+Foram aplicadas tarjas localizadas às informações identificadas como passíveis de proteção, incluindo CPF, SIAPE, agência e conta bancária, chaves Pix, identificadores de transações, endereços de e-mail não institucionais e códigos de acesso ou autenticação que poderiam permitir a recuperação das informações protegidas.
 
-O conjunto preserva 653 páginas. Os padrões de texto pesquisados foram reavaliados após o tratamento; não foram encontrados resíduos detectáveis pelos mesmos padrões. A inspeção visual foi feita por amostragem. Informações presentes exclusivamente em imagens, códigos não identificados ou outros formatos não abrangidos pelos padrões exigem revisão complementar. O procedimento não certifica anonimização irreversível ou autorização institucional de divulgação. O pacote é uma versão candidata destinada à conferência do pesquisador antes de eventual publicação.
+Foram preservados os nomes de órgãos públicos, servidores no exercício de suas funções, empresas, CNPJ de pessoas jurídicas, números de processos, datas, cláusulas, tabelas, valores financeiros e contatos institucionais, exceto quando associados a campos sujeitos à proteção.
 
-| ID | Páginas | Páginas com tarjas | Tarjas aplicadas |
-| --- | ---: | ---: | ---: |
+Os links de acesso a fontes privadas foram desativados, e os metadados e anexos incorporados foram removidos quando presentes. O tratamento foi realizado mediante remoção do conteúdo subjacente às tarjas, e não apenas por sobreposição visual.
+
+## Conferência documental
+
+O corpus totaliza 653 páginas, das quais 78 receberam tarjas localizadas, conforme apresentado na tabela a seguir.
+
+| Documento | Páginas | Páginas com tarjas | Tarjas aplicadas |
+|---|---:|---:|---:|
 | D01 | 117 | 0 | 0 |
 | D02 | 23 | 0 | 0 |
 | D03 | 168 | 1 | 2 |
@@ -34,4 +40,14 @@ O conjunto preserva 653 páginas. Os padrões de texto pesquisados foram reavali
 | D20 | 2 | 2 | 4 |
 | **Total** | **653** | **78** | **142** |
 
-As 575 páginas sem tarjas mantêm seu conteúdo visual de origem, sujeito à remoção de metadados e links ativos restritos. Os nomes D01_revisao_minimizada.pdf a D20_revisao_minimizada.pdf foram mantidos para substituição direta dos arquivos antigos. O Gold e os PDFs originais não integram este pacote. A equivalência da representação para fins experimentais e a validação das evidências permanecem etapas anteriores à coleta. O banco de perguntas e as planilhas da revisão RC6 permanecem vigentes.
+Após o tratamento, foi realizada uma conferência automatizada do conteúdo textual, complementada por inspeção visual por amostragem. Não foram identificados resíduos correspondentes aos padrões de dados pesquisados.
+
+As 575 páginas que não receberam tarjas preservam seu conteúdo visual de origem. O procedimento adotado busca conciliar a proteção das informações pessoais com a preservação das características documentais necessárias à pesquisa.
+
+## Disponibilidade dos materiais
+
+Os documentos disponibilizados correspondem às cópias submetidas ao tratamento de proteção de dados. Os arquivos originais e as respostas de referência (Gold) não integram a distribuição pública.
+
+A disponibilização dos documentos observa as condições aplicáveis de acesso e proteção de dados, incluindo a necessidade de conferência complementar das informações presentes exclusivamente em imagens e das autorizações institucionais cabíveis. O tratamento realizado não constitui certificação de anonimização integral.
+
+A equivalência da representação documental e a validação das evidências utilizadas nas respostas de referência serão verificadas antes da coleta experimental.
