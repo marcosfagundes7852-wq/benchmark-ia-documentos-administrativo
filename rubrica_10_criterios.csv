@@ -1,0 +1,13 @@
+﻿Critério;Função;Escala;Nota 0;Nota 1;Nota 2
+Correção factual;Principal;0–2;Fato central incorreto ou resposta substantiva ausente.;Parte dos fatos correta, com erro material.;Afirmações relevantes corretas.
+Completude;Principal;0–2;Elementos essenciais ausentes.;Parte dos elementos solicitados ausente.;Todos os elementos pertinentes contemplados.
+Precisão;Complementar;0–2;Valores, unidades ou qualificações materialmente imprecisos.;Imprecisões pontuais.;Valores, unidades e qualificações precisos, quando pertinentes.
+Consistência;Complementar;0–2;Contradições internas materiais.;Incoerência pontual.;Coerência interna, sem contradições relevantes.
+Clareza;Complementar;0–2;Ininteligível ou ambígua a ponto de impedir o uso.;Compreensível, mas com ambiguidades.;Linguagem inequívoca e organizada.
+Profundidade;Complementar;0–2;Análise necessária ausente ou inadequada.;Análise pertinente, porém insuficiente.;Análise e detalhe proporcionais à pergunta.
+Fidelidade / evidência documental;Principal;0–2;Sem respaldo documental material ou evidência incompatível.;Respaldo parcial ou insuficiente.;Afirmações sustentadas pelo documento e evidência corretamente localizada.
+Omissão;Diagnóstico;0–1;Nenhuma omissão relevante.;Informação relevante presente no documento e solicitada está ausente.;
+Alucinação;Diagnóstico;0–1;Nenhuma afirmação material sem respaldo.;Afirmação material sem respaldo no documento ou Gold após conferência.;
+Erro;Diagnóstico;0–1;Nenhuma falha identificada.;Ao menos uma falha material, inclusive em resposta parcialmente correta.;
+Acerto documental completo;Derivado;0–1;Ao menos um critério principal menor que 2.;Correção, completude e fidelidade/evidência = 2.;
+Estabilidade;Separada;Repetições;Não integra as notas.;Comparar três execuções independentes do mesmo par e API.;

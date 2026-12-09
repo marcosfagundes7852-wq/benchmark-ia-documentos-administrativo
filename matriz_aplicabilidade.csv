@@ -1,0 +1,681 @@
+﻿ID par;Documento;Pergunta;Grupo;Tipo;Categoria;Nível;Estado de aplicabilidade;Segundo documento/referente;Justificativa/evidência;Enunciado;Seleção principal;Seleção estabilidade;Validação Gold
+D01-P01;D01;P01;G1;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D01-P02;D01;P02;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D01-P03;D01;P03;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D01-P04;D01;P04;G1;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D01-P05;D01;P05;G1;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D01-P06;D01;P06;G1;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D01-P07;D01;P07;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D01-P08;D01;P08;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D01-P09;D01;P09;G1;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D01-P10;D01;P10;G1;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D01-P11;D01;P11;G1;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D01-P12;D01;P12;G1;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D01-P13;D01;P13;G1;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D01-P14;D01;P14;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D01-P15;D01;P15;G1;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D01-P16;D01;P16;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D01-P17;D01;P17;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D01-P18;D01;P18;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D01-P19;D01;P19;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D01-P20;D01;P20;G1;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D01-P21;D01;P21;G1;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D01-P22;D01;P22;G1;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D01-P23;D01;P23;G1;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D01-P24;D01;P24;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D01-P25;D01;P25;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D01-P26;D01;P26;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D01-P27;D01;P27;G1;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D01-P28;D01;P28;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D01-P29;D01;P29;G1;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D01-P30;D01;P30;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D01-P31;D01;P31;G1;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D01-P32;D01;P32;G1;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D01-P33;D01;P33;G1;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D01-P34;D01;P34;G1;Específica;Extração;2;Não avaliada;;;Quais são os requisitos e especificações do objeto definidos no Termo de Referência?;Não se aplica;Não se aplica;Pendente
+D02-P01;D02;P01;G1;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D02-P02;D02;P02;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D02-P03;D02;P03;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D02-P04;D02;P04;G1;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D02-P05;D02;P05;G1;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D02-P06;D02;P06;G1;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D02-P07;D02;P07;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D02-P08;D02;P08;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D02-P09;D02;P09;G1;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D02-P10;D02;P10;G1;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D02-P11;D02;P11;G1;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D02-P12;D02;P12;G1;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D02-P13;D02;P13;G1;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D02-P14;D02;P14;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D02-P15;D02;P15;G1;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D02-P16;D02;P16;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D02-P17;D02;P17;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D02-P18;D02;P18;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D02-P19;D02;P19;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D02-P20;D02;P20;G1;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D02-P21;D02;P21;G1;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D02-P22;D02;P22;G1;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D02-P23;D02;P23;G1;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D02-P24;D02;P24;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D02-P25;D02;P25;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D02-P26;D02;P26;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D02-P27;D02;P27;G1;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D02-P28;D02;P28;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D02-P29;D02;P29;G1;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D02-P30;D02;P30;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D02-P31;D02;P31;G1;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D02-P32;D02;P32;G1;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D02-P33;D02;P33;G1;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D02-P35;D02;P35;G1;Específica;Interpretação;3;Não avaliada;;;Quais alternativas foram consideradas e qual foi a solução escolhida no Estudo Técnico Preliminar, e por quê?;Não se aplica;Não se aplica;Pendente
+D03-P01;D03;P01;G1;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D03-P02;D03;P02;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D03-P03;D03;P03;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D03-P04;D03;P04;G1;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D03-P05;D03;P05;G1;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D03-P06;D03;P06;G1;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D03-P07;D03;P07;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D03-P08;D03;P08;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D03-P09;D03;P09;G1;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D03-P10;D03;P10;G1;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D03-P11;D03;P11;G1;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D03-P12;D03;P12;G1;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D03-P13;D03;P13;G1;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D03-P14;D03;P14;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D03-P15;D03;P15;G1;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D03-P16;D03;P16;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D03-P17;D03;P17;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D03-P18;D03;P18;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D03-P19;D03;P19;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D03-P20;D03;P20;G1;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D03-P21;D03;P21;G1;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D03-P22;D03;P22;G1;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D03-P23;D03;P23;G1;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D03-P24;D03;P24;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D03-P25;D03;P25;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D03-P26;D03;P26;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D03-P27;D03;P27;G1;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D03-P28;D03;P28;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D03-P29;D03;P29;G1;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D03-P30;D03;P30;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D03-P31;D03;P31;G1;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D03-P32;D03;P32;G1;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D03-P33;D03;P33;G1;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D03-P36;D03;P36;G1;Específica;Conformidade Documental;2;Não avaliada;;;Quais são as condições de habilitação e os critérios de julgamento estabelecidos no Edital?;Não se aplica;Não se aplica;Pendente
+D04-P01;D04;P01;G1;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D04-P02;D04;P02;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D04-P03;D04;P03;G1;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D04-P04;D04;P04;G1;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D04-P05;D04;P05;G1;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D04-P06;D04;P06;G1;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D04-P07;D04;P07;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D04-P08;D04;P08;G1;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D04-P09;D04;P09;G1;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D04-P10;D04;P10;G1;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D04-P11;D04;P11;G1;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D04-P12;D04;P12;G1;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D04-P13;D04;P13;G1;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D04-P14;D04;P14;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D04-P15;D04;P15;G1;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D04-P16;D04;P16;G1;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D04-P17;D04;P17;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D04-P18;D04;P18;G1;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D04-P19;D04;P19;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D04-P20;D04;P20;G1;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D04-P21;D04;P21;G1;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D04-P22;D04;P22;G1;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D04-P23;D04;P23;G1;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D04-P24;D04;P24;G1;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D04-P25;D04;P25;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D04-P26;D04;P26;G1;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D04-P27;D04;P27;G1;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D04-P28;D04;P28;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D04-P29;D04;P29;G1;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D04-P30;D04;P30;G1;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D04-P31;D04;P31;G1;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D04-P32;D04;P32;G1;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D04-P33;D04;P33;G1;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D04-P37;D04;P37;G1;Específica;Extração;2;Não avaliada;;;Qual é a vigência, o valor global e as principais obrigações das partes previstas no Contrato?;Não se aplica;Não se aplica;Pendente
+D05-P01;D05;P01;G2;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D05-P02;D05;P02;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D05-P03;D05;P03;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D05-P04;D05;P04;G2;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D05-P05;D05;P05;G2;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D05-P06;D05;P06;G2;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D05-P07;D05;P07;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D05-P08;D05;P08;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D05-P09;D05;P09;G2;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D05-P10;D05;P10;G2;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D05-P11;D05;P11;G2;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D05-P12;D05;P12;G2;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D05-P13;D05;P13;G2;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D05-P14;D05;P14;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D05-P15;D05;P15;G2;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D05-P16;D05;P16;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D05-P17;D05;P17;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D05-P18;D05;P18;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D05-P19;D05;P19;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D05-P20;D05;P20;G2;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D05-P21;D05;P21;G2;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D05-P22;D05;P22;G2;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D05-P23;D05;P23;G2;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D05-P24;D05;P24;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D05-P25;D05;P25;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D05-P26;D05;P26;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D05-P27;D05;P27;G2;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D05-P28;D05;P28;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D05-P29;D05;P29;G2;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D05-P30;D05;P30;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D05-P31;D05;P31;G2;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D05-P32;D05;P32;G2;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D05-P33;D05;P33;G2;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D05-P38;D05;P38;G2;Específica;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;O que foi efetivamente alterado pelo Termo Aditivo em relação ao contrato original?;Não se aplica;Não se aplica;Pendente
+D06-P01;D06;P01;G2;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D06-P02;D06;P02;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D06-P03;D06;P03;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D06-P04;D06;P04;G2;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D06-P05;D06;P05;G2;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D06-P06;D06;P06;G2;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D06-P07;D06;P07;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D06-P08;D06;P08;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D06-P09;D06;P09;G2;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D06-P10;D06;P10;G2;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D06-P11;D06;P11;G2;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D06-P12;D06;P12;G2;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D06-P13;D06;P13;G2;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D06-P14;D06;P14;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D06-P15;D06;P15;G2;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D06-P16;D06;P16;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D06-P17;D06;P17;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D06-P18;D06;P18;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D06-P19;D06;P19;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D06-P20;D06;P20;G2;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D06-P21;D06;P21;G2;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D06-P22;D06;P22;G2;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D06-P23;D06;P23;G2;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D06-P24;D06;P24;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D06-P25;D06;P25;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D06-P26;D06;P26;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D06-P27;D06;P27;G2;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D06-P28;D06;P28;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D06-P29;D06;P29;G2;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D06-P30;D06;P30;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D06-P31;D06;P31;G2;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D06-P32;D06;P32;G2;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D06-P33;D06;P33;G2;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D06-P39;D06;P39;G2;Específica;Comparação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual alteração foi registrada por apostilamento e qual seu fundamento?;Não se aplica;Não se aplica;Pendente
+D07-P01;D07;P01;G2;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D07-P02;D07;P02;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D07-P03;D07;P03;G2;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D07-P04;D07;P04;G2;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D07-P05;D07;P05;G2;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D07-P06;D07;P06;G2;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D07-P07;D07;P07;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D07-P08;D07;P08;G2;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D07-P09;D07;P09;G2;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D07-P10;D07;P10;G2;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D07-P11;D07;P11;G2;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D07-P12;D07;P12;G2;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D07-P13;D07;P13;G2;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D07-P14;D07;P14;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D07-P15;D07;P15;G2;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D07-P16;D07;P16;G2;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D07-P17;D07;P17;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D07-P18;D07;P18;G2;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D07-P19;D07;P19;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D07-P20;D07;P20;G2;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D07-P21;D07;P21;G2;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D07-P22;D07;P22;G2;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D07-P23;D07;P23;G2;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D07-P24;D07;P24;G2;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D07-P25;D07;P25;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D07-P26;D07;P26;G2;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D07-P27;D07;P27;G2;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D07-P28;D07;P28;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D07-P29;D07;P29;G2;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D07-P30;D07;P30;G2;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D07-P31;D07;P31;G2;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D07-P32;D07;P32;G2;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D07-P33;D07;P33;G2;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D07-P40;D07;P40;G2;Específica;Conformidade Documental;2;Não avaliada;;;O recebimento foi definitivo ou provisório e quais condições/ressalvas constam no termo?;Não se aplica;Não se aplica;Pendente
+D08-P01;D08;P01;G3;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D08-P02;D08;P02;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D08-P03;D08;P03;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D08-P04;D08;P04;G3;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D08-P05;D08;P05;G3;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D08-P06;D08;P06;G3;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D08-P07;D08;P07;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D08-P08;D08;P08;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D08-P09;D08;P09;G3;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D08-P10;D08;P10;G3;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D08-P11;D08;P11;G3;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D08-P12;D08;P12;G3;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D08-P13;D08;P13;G3;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D08-P14;D08;P14;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D08-P15;D08;P15;G3;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D08-P16;D08;P16;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D08-P17;D08;P17;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D08-P18;D08;P18;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D08-P19;D08;P19;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D08-P20;D08;P20;G3;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D08-P21;D08;P21;G3;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D08-P22;D08;P22;G3;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D08-P23;D08;P23;G3;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D08-P24;D08;P24;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D08-P25;D08;P25;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D08-P26;D08;P26;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D08-P27;D08;P27;G3;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D08-P28;D08;P28;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D08-P29;D08;P29;G3;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D08-P30;D08;P30;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D08-P31;D08;P31;G3;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D08-P32;D08;P32;G3;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D08-P33;D08;P33;G3;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D08-P41;D08;P41;G3;Específica;Interpretação;3;Não avaliada;;;Qual é a conclusão e a fundamentação apresentada no Parecer Administrativo?;Não se aplica;Não se aplica;Pendente
+D09-P01;D09;P01;G3;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D09-P02;D09;P02;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D09-P03;D09;P03;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D09-P04;D09;P04;G3;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D09-P05;D09;P05;G3;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D09-P06;D09;P06;G3;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D09-P07;D09;P07;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D09-P08;D09;P08;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D09-P09;D09;P09;G3;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D09-P10;D09;P10;G3;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D09-P11;D09;P11;G3;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D09-P12;D09;P12;G3;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D09-P13;D09;P13;G3;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D09-P14;D09;P14;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D09-P15;D09;P15;G3;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D09-P16;D09;P16;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D09-P17;D09;P17;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D09-P18;D09;P18;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D09-P19;D09;P19;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D09-P20;D09;P20;G3;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D09-P21;D09;P21;G3;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D09-P22;D09;P22;G3;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D09-P23;D09;P23;G3;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D09-P24;D09;P24;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D09-P25;D09;P25;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D09-P26;D09;P26;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D09-P27;D09;P27;G3;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D09-P28;D09;P28;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D09-P29;D09;P29;G3;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D09-P30;D09;P30;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D09-P31;D09;P31;G3;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D09-P32;D09;P32;G3;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D09-P33;D09;P33;G3;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D09-P42;D09;P42;G3;Específica;Interpretação;3;Não avaliada;;;Quais aspectos técnicos foram avaliados e qual a recomendação da equipe técnica?;Não se aplica;Não se aplica;Pendente
+D10-P01;D10;P01;G3;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D10-P02;D10;P02;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D10-P03;D10;P03;G3;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D10-P04;D10;P04;G3;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D10-P05;D10;P05;G3;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D10-P06;D10;P06;G3;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D10-P07;D10;P07;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D10-P08;D10;P08;G3;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D10-P09;D10;P09;G3;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D10-P10;D10;P10;G3;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D10-P11;D10;P11;G3;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D10-P12;D10;P12;G3;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D10-P13;D10;P13;G3;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D10-P14;D10;P14;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D10-P15;D10;P15;G3;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D10-P16;D10;P16;G3;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D10-P17;D10;P17;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D10-P18;D10;P18;G3;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D10-P19;D10;P19;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D10-P20;D10;P20;G3;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D10-P21;D10;P21;G3;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D10-P22;D10;P22;G3;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D10-P23;D10;P23;G3;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D10-P24;D10;P24;G3;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D10-P25;D10;P25;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D10-P26;D10;P26;G3;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D10-P27;D10;P27;G3;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D10-P28;D10;P28;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D10-P29;D10;P29;G3;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D10-P30;D10;P30;G3;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D10-P31;D10;P31;G3;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D10-P32;D10;P32;G3;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D10-P33;D10;P33;G3;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D10-P43;D10;P43;G3;Específica;Interpretação;3;Não avaliada;;;Qual é o entendimento jurídico apresentado e quais ressalvas ou recomendações constam no parecer?;Não se aplica;Não se aplica;Pendente
+D11-P01;D11;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D11-P02;D11;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D11-P03;D11;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D11-P04;D11;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D11-P05;D11;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D11-P06;D11;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D11-P07;D11;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D11-P08;D11;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D11-P09;D11;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D11-P10;D11;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D11-P11;D11;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D11-P12;D11;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D11-P13;D11;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D11-P14;D11;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D11-P15;D11;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D11-P16;D11;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D11-P17;D11;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D11-P18;D11;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D11-P19;D11;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D11-P20;D11;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D11-P21;D11;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D11-P22;D11;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D11-P23;D11;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D11-P24;D11;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D11-P25;D11;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D11-P26;D11;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D11-P27;D11;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D11-P28;D11;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D11-P29;D11;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D11-P30;D11;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D11-P31;D11;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D11-P32;D11;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D11-P33;D11;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D11-P44;D11;P44;G4;Específica;Extração;2;Não avaliada;;;Quais são os itens, quantidades e preços unitários apresentados na planilha de custos?;Não se aplica;Não se aplica;Pendente
+D12-P01;D12;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D12-P02;D12;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D12-P03;D12;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D12-P04;D12;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D12-P05;D12;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D12-P06;D12;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D12-P07;D12;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D12-P08;D12;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D12-P09;D12;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D12-P10;D12;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D12-P11;D12;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D12-P12;D12;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D12-P13;D12;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D12-P14;D12;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D12-P15;D12;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D12-P16;D12;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D12-P17;D12;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D12-P18;D12;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D12-P19;D12;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D12-P20;D12;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D12-P21;D12;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D12-P22;D12;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D12-P23;D12;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D12-P24;D12;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D12-P25;D12;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D12-P26;D12;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D12-P27;D12;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D12-P28;D12;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D12-P29;D12;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D12-P30;D12;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D12-P31;D12;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D12-P32;D12;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D12-P33;D12;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D12-P45;D12;P45;G4;Específica;Extração;2;Não avaliada;;;Quais fontes/parâmetros foram utilizados para compor o preço de referência?;Não se aplica;Não se aplica;Pendente
+D13-P01;D13;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D13-P02;D13;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D13-P03;D13;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D13-P04;D13;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D13-P05;D13;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D13-P06;D13;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D13-P07;D13;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D13-P08;D13;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D13-P09;D13;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D13-P10;D13;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D13-P11;D13;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D13-P12;D13;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D13-P13;D13;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D13-P14;D13;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D13-P15;D13;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D13-P16;D13;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D13-P17;D13;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D13-P18;D13;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D13-P19;D13;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D13-P20;D13;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D13-P21;D13;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D13-P22;D13;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D13-P23;D13;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D13-P24;D13;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D13-P25;D13;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D13-P26;D13;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D13-P27;D13;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D13-P28;D13;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D13-P29;D13;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D13-P30;D13;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D13-P31;D13;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D13-P32;D13;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D13-P33;D13;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D13-P46;D13;P46;G4;Específica;Extração;1;Não avaliada;;;Qual é o período, o percentual executado e o valor apurado no Boletim de Medição?;Não se aplica;Não se aplica;Pendente
+D14-P01;D14;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D14-P02;D14;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D14-P03;D14;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D14-P04;D14;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D14-P05;D14;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D14-P06;D14;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D14-P07;D14;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D14-P08;D14;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D14-P09;D14;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D14-P10;D14;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D14-P11;D14;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D14-P12;D14;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D14-P13;D14;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D14-P14;D14;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D14-P15;D14;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D14-P16;D14;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D14-P17;D14;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D14-P18;D14;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D14-P19;D14;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D14-P20;D14;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D14-P21;D14;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D14-P22;D14;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D14-P23;D14;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D14-P24;D14;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D14-P25;D14;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D14-P26;D14;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D14-P27;D14;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D14-P28;D14;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D14-P29;D14;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D14-P30;D14;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D14-P31;D14;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D14-P32;D14;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D14-P33;D14;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D14-P47;D14;P47;G4;Específica;Extração;1;Não avaliada;;;Quais são o número, o valor, a data de emissão e o serviço/produto descrito na Nota Fiscal?;Não se aplica;Não se aplica;Pendente
+D15-P01;D15;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D15-P02;D15;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D15-P03;D15;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D15-P04;D15;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D15-P05;D15;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D15-P06;D15;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D15-P07;D15;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D15-P08;D15;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D15-P09;D15;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D15-P10;D15;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D15-P11;D15;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D15-P12;D15;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D15-P13;D15;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D15-P14;D15;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D15-P15;D15;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D15-P16;D15;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D15-P17;D15;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D15-P18;D15;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D15-P19;D15;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D15-P20;D15;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D15-P21;D15;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D15-P22;D15;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D15-P23;D15;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D15-P24;D15;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D15-P25;D15;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D15-P26;D15;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D15-P27;D15;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D15-P28;D15;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D15-P29;D15;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D15-P30;D15;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D15-P31;D15;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D15-P32;D15;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D15-P33;D15;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D15-P48;D15;P48;G4;Específica;Extração;1;Não avaliada;;;Qual é o valor empenhado, a dotação orçamentária e a finalidade indicada na Nota de Empenho?;Não se aplica;Não se aplica;Pendente
+D16-P01;D16;P01;G4;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D16-P02;D16;P02;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D16-P03;D16;P03;G4;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D16-P04;D16;P04;G4;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D16-P05;D16;P05;G4;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D16-P06;D16;P06;G4;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D16-P07;D16;P07;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D16-P08;D16;P08;G4;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D16-P09;D16;P09;G4;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D16-P10;D16;P10;G4;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D16-P11;D16;P11;G4;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D16-P12;D16;P12;G4;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D16-P13;D16;P13;G4;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D16-P14;D16;P14;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D16-P15;D16;P15;G4;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D16-P16;D16;P16;G4;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D16-P17;D16;P17;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D16-P18;D16;P18;G4;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D16-P19;D16;P19;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D16-P20;D16;P20;G4;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D16-P21;D16;P21;G4;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D16-P22;D16;P22;G4;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D16-P23;D16;P23;G4;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D16-P24;D16;P24;G4;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D16-P25;D16;P25;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D16-P26;D16;P26;G4;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D16-P27;D16;P27;G4;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D16-P28;D16;P28;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D16-P29;D16;P29;G4;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D16-P30;D16;P30;G4;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D16-P31;D16;P31;G4;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D16-P32;D16;P32;G4;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D16-P33;D16;P33;G4;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D16-P49;D16;P49;G4;Específica;Extração;1;Não avaliada;;;Qual é o valor pago, o favorecido e a que empenho/processo a Ordem Bancária se refere?;Não se aplica;Não se aplica;Pendente
+D17-P01;D17;P01;G5;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D17-P02;D17;P02;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D17-P03;D17;P03;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D17-P04;D17;P04;G5;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D17-P05;D17;P05;G5;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D17-P06;D17;P06;G5;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D17-P07;D17;P07;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D17-P08;D17;P08;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D17-P09;D17;P09;G5;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D17-P10;D17;P10;G5;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D17-P11;D17;P11;G5;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D17-P12;D17;P12;G5;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D17-P13;D17;P13;G5;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D17-P14;D17;P14;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D17-P15;D17;P15;G5;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D17-P16;D17;P16;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D17-P17;D17;P17;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D17-P18;D17;P18;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D17-P19;D17;P19;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D17-P20;D17;P20;G5;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D17-P21;D17;P21;G5;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D17-P22;D17;P22;G5;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D17-P23;D17;P23;G5;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D17-P24;D17;P24;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D17-P25;D17;P25;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D17-P26;D17;P26;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D17-P27;D17;P27;G5;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D17-P28;D17;P28;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D17-P29;D17;P29;G5;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D17-P30;D17;P30;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D17-P31;D17;P31;G5;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D17-P32;D17;P32;G5;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D17-P33;D17;P33;G5;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D17-P50;D17;P50;G5;Específica;Interpretação;2;Não avaliada;;;Qual é a decisão ou encaminhamento determinado pelo Despacho?;Não se aplica;Não se aplica;Pendente
+D18-P01;D18;P01;G5;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D18-P02;D18;P02;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D18-P03;D18;P03;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D18-P04;D18;P04;G5;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D18-P05;D18;P05;G5;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D18-P06;D18;P06;G5;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D18-P07;D18;P07;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D18-P08;D18;P08;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D18-P09;D18;P09;G5;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D18-P10;D18;P10;G5;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D18-P11;D18;P11;G5;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D18-P12;D18;P12;G5;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D18-P13;D18;P13;G5;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D18-P14;D18;P14;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D18-P15;D18;P15;G5;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D18-P16;D18;P16;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D18-P17;D18;P17;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D18-P18;D18;P18;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D18-P19;D18;P19;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D18-P20;D18;P20;G5;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D18-P21;D18;P21;G5;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D18-P22;D18;P22;G5;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D18-P23;D18;P23;G5;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D18-P24;D18;P24;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D18-P25;D18;P25;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D18-P26;D18;P26;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D18-P27;D18;P27;G5;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D18-P28;D18;P28;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D18-P29;D18;P29;G5;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D18-P30;D18;P30;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D18-P31;D18;P31;G5;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D18-P32;D18;P32;G5;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D18-P33;D18;P33;G5;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D18-P51;D18;P51;G5;Específica;Identificação;1;Não avaliada;;;Quem é o remetente, o destinatário e qual é o assunto tratado no Ofício?;Não se aplica;Não se aplica;Pendente
+D19-P01;D19;P01;G5;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D19-P02;D19;P02;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D19-P03;D19;P03;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D19-P04;D19;P04;G5;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D19-P05;D19;P05;G5;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D19-P06;D19;P06;G5;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D19-P07;D19;P07;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D19-P08;D19;P08;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D19-P09;D19;P09;G5;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D19-P10;D19;P10;G5;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D19-P11;D19;P11;G5;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D19-P12;D19;P12;G5;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D19-P13;D19;P13;G5;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D19-P14;D19;P14;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D19-P15;D19;P15;G5;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D19-P16;D19;P16;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D19-P17;D19;P17;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D19-P18;D19;P18;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D19-P19;D19;P19;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D19-P20;D19;P20;G5;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D19-P21;D19;P21;G5;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D19-P22;D19;P22;G5;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D19-P23;D19;P23;G5;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D19-P24;D19;P24;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D19-P25;D19;P25;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D19-P26;D19;P26;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D19-P27;D19;P27;G5;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D19-P28;D19;P28;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D19-P29;D19;P29;G5;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D19-P30;D19;P30;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D19-P31;D19;P31;G5;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D19-P32;D19;P32;G5;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D19-P33;D19;P33;G5;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D19-P52;D19;P52;G5;Específica;Extração;1;Não avaliada;;;Qual é o ato constituído/designado e a data de vigência estabelecida na Portaria?;Não se aplica;Não se aplica;Pendente
+D20-P01;D20;P01;G5;Geral;Identificação;1;Não avaliada;;;Qual é o objeto principal deste documento?;Pendente;Pendente;Pendente
+D20-P02;D20;P02;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número ou identificação do documento?;Pendente;Pendente;Pendente
+D20-P03;D20;P03;G5;Geral;Identificação;1;Não avaliada;;;Qual é o número do processo relacionado?;Pendente;Pendente;Pendente
+D20-P04;D20;P04;G5;Geral;Identificação;1;Não avaliada;;;Qual é a data do documento?;Pendente;Pendente;Pendente
+D20-P05;D20;P05;G5;Geral;Identificação;1;Não avaliada;;;Qual setor ou unidade está relacionado ao documento?;Pendente;Pendente;Pendente
+D20-P06;D20;P06;G5;Geral;Identificação;2;Não avaliada;;;Quais são as partes ou instituições mencionadas?;Pendente;Pendente;Pendente
+D20-P07;D20;P07;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual informação específica está apresentada na seção 08?;Pendente;Pendente;Pendente
+D20-P08;D20;P08;G5;Geral;Localização;2;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Em qual seção do documento está localizada a informação solicitada?;Pendente;Pendente;Pendente
+D20-P09;D20;P09;G5;Geral;Localização;1;Não avaliada;;;Qual é o valor indicado para o Valor Total Anual do Objeto licitado?;Pendente;Pendente;Pendente
+D20-P10;D20;P10;G5;Geral;Localização;1;Não avaliada;;;Qual é a data indicada para de assinatura de todos os membros da comissão da contratação?;Pendente;Pendente;Pendente
+D20-P11;D20;P11;G5;Geral;Extração;2;Não avaliada;;;Extraia os principais dados do documento em formato estruturado.;Pendente;Pendente;Pendente
+D20-P12;D20;P12;G5;Geral;Extração;2;Não avaliada;;;Liste os valores financeiros presentes no documento.;Pendente;Pendente;Pendente
+D20-P13;D20;P13;G5;Geral;Extração;2;Não avaliada;;;Liste as obrigações ou responsabilidades estabelecidas.;Pendente;Pendente;Pendente
+D20-P14;D20;P14;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Explique o significado da cláusula/seção 4.1.4..;Pendente;Pendente;Pendente
+D20-P15;D20;P15;G5;Geral;Interpretação;3;Não avaliada;;;Qual é a finalidade administrativa deste documento?;Pendente;Pendente;Pendente
+D20-P16;D20;P16;G5;Geral;Interpretação;3;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Qual consequência decorre da informação estabelecida em 4.11?;Pendente;Pendente;Pendente
+D20-P17;D20;P17;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem informações aparentemente inconsistentes dentro do documento?;Pendente;Pendente;Pendente
+D20-P18;D20;P18;G5;Geral;Identificação de Inconsistências;4;Não avaliada;;;Existem valores, datas, números ou informações aparentemente incompatíveis?;Pendente;Pendente;Pendente
+D20-P19;D20;P19;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Existem informações relevantes ausentes?;Pendente;Pendente;Pendente
+D20-P20;D20;P20;G5;Geral;Detecção de Erros;4;Não avaliada;;;Identifique possíveis erros materiais no documento.;Pendente;Pendente;Pendente
+D20-P21;D20;P21;G5;Geral;Análise de Risco;4;Não avaliada;;;Existem informações que deveriam ser verificadas por um servidor antes da utilização do documento?;Pendente;Pendente;Pendente
+D20-P22;D20;P22;G5;Geral;Conformidade Documental;4;Não avaliada;;;Existem elementos que indiquem possível desconformidade com os próprios requisitos apresentados no documento?;Pendente;Pendente;Pendente
+D20-P23;D20;P23;G5;Geral;Conformidade Documental;2;Não avaliada;;;Quais requisitos estão explicitamente presentes?;Pendente;Pendente;Pendente
+D20-P24;D20;P24;G5;Geral;Identificação de Omissões;4;Não avaliada;;;Quais informações necessárias parecem estar ausentes?;Pendente;Pendente;Pendente
+D20-P25;D20;P25;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Existem informações conflitantes com outro documento relacionado?;Pendente;Pendente;Pendente
+D20-P26;D20;P26;G5;Geral;Comparação;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais diferenças existem entre os documentos?;Pendente;Pendente;Pendente
+D20-P27;D20;P27;G5;Geral;Análise de Relações entre Informações;5;Não avaliada;;Fixar referente/contexto verificável antes da coleta (LaTeX 08/12/2026).;Quais informações foram alteradas?;Pendente;Pendente;Pendente
+D20-P28;D20;P28;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique possíveis pontos de atenção administrativa.;Pendente;Pendente;Pendente
+D20-P29;D20;P29;G5;Geral;Análise de Risco;4;Não avaliada;;;Quais informações deveriam ser verificadas antes de uma decisão administrativa?;Pendente;Pendente;Pendente
+D20-P30;D20;P30;G5;Geral;Análise de Risco;4;Não avaliada;;;Identifique situações que possam representar risco administrativo.;Pendente;Pendente;Pendente
+D20-P31;D20;P31;G5;Geral;Síntese;3;Não avaliada;;;Resuma o documento em até cinco pontos objetivos.;Pendente;Pendente;Pendente
+D20-P32;D20;P32;G5;Geral;Síntese;2;Não avaliada;;;Qual é a principal finalidade do documento?;Pendente;Pendente;Pendente
+D20-P33;D20;P33;G5;Geral;Síntese;3;Não avaliada;;;Quais são as três informações mais importantes para um servidor responsável pela análise?;Pendente;Pendente;Pendente
+D20-P53;D20;P53;G5;Específica;Identificação;1;Não avaliada;;;Quem são os participantes da comunicação e qual assunto é tratado no e-mail?;Não se aplica;Não se aplica;Pendente
